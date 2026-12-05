@@ -1,7 +1,7 @@
 {
   "schema": 1,
-  "version": 9,
-  "updatedAt": "2026-11-26T14:40:31Z",
+  "version": 10,
+  "updatedAt": "2026-12-05T09:50:17Z",
   "entries": [
     {
       "id": "fb_hJTUEnCrDOEbIR4p",
@@ -23,11 +23,11 @@
         "kind": "device",
         "value": "251c3de8-1b23-464d-931a-dcee1d3f4705"
       },
-      "status": "new",
+      "status": "read",
       "createdAt": "2026-11-21T13:42:24Z",
-      "readAt": null,
+      "readAt": "2026-12-05T09:50:17Z",
       "doneAt": null,
-      "updatedAt": "2026-11-21T13:42:24Z"
+      "updatedAt": "2026-12-05T09:50:17Z"
     },
     {
       "id": "fb_4wJb_1nq5Z7oUHL6",
