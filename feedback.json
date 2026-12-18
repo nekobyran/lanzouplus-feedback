@@ -1,7 +1,7 @@
 {
   "schema": 1,
-  "version": 11,
-  "updatedAt": "2026-12-18T17:40:12Z",
+  "version": 12,
+  "updatedAt": "2026-12-18T17:40:15Z",
   "entries": [
     {
       "id": "fb_hJTUEnCrDOEbIR4p",
@@ -36,11 +36,11 @@
         "kind": "device",
         "value": "92352204-89f3-4f43-9662-c7518852b336"
       },
-      "status": "read",
+      "status": "done",
       "createdAt": "2026-11-21T09:29:07Z",
       "readAt": "2026-11-21T11:48:16Z",
-      "doneAt": null,
-      "updatedAt": "2026-11-21T11:48:21Z",
+      "doneAt": "2026-12-18T17:40:15Z",
+      "updatedAt": "2026-12-18T17:40:15Z",
       "reply": "已解决",
       "repliedAt": "2026-11-21T11:48:21Z"
     },
