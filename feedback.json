@@ -1,8 +1,86 @@
 {
   "schema": 1,
-  "version": 13,
-  "updatedAt": "2026-12-18T17:40:17Z",
+  "version": 14,
+  "updatedAt": "2026-12-18T17:40:27Z",
   "entries": [
+    {
+      "id": "fb_A2AbaIOmYeSbtP38",
+      "content": "进来就是读取失败什么内容都不显示",
+      "identity": {
+        "kind": "device",
+        "value": "907b3bd6-0e10-4792-8a6c-9676a973e50d"
+      },
+      "status": "done",
+      "createdAt": "2026-12-13T09:28:19Z",
+      "readAt": "2026-12-18T17:40:01Z",
+      "doneAt": "2026-12-18T17:40:01Z",
+      "updatedAt": "2026-12-18T17:40:01Z"
+    },
+    {
+      "id": "fb_ALioPhtJnq3bDxYj",
+      "content": "更新后一直显示操作失败",
+      "identity": {
+        "kind": "device",
+        "value": "34a96462-5085-47b1-ad6a-fd038f7aa45f"
+      },
+      "status": "done",
+      "createdAt": "2026-12-12T04:18:33Z",
+      "readAt": "2026-12-18T17:40:02Z",
+      "doneAt": "2026-12-18T17:40:02Z",
+      "updatedAt": "2026-12-18T17:40:02Z"
+    },
+    {
+      "id": "fb_tS1jTGKE0yhM5edz",
+      "content": "更新新版本后一直提示分类读取失败",
+      "identity": {
+        "kind": "device",
+        "value": "a90891ab-b431-41af-8635-3b7df1e239f3"
+      },
+      "status": "done",
+      "createdAt": "2026-12-11T08:57:26Z",
+      "readAt": "2026-12-18T17:40:04Z",
+      "doneAt": "2026-12-18T17:40:04Z",
+      "updatedAt": "2026-12-18T17:40:04Z"
+    },
+    {
+      "id": "fb_JVT50SrguPPPg4K-",
+      "content": "时间：2026-12-10 16:20:25\n线程：main\n版本：2.2.1 (2002001)\n\njava.lang.IllegalStateException: 无法读取源分类\n\tat x.Yi.<init>(Unknown Source:127)\n\tat x.ih.M0(Unknown Source:15)\n\tat x.t0.M0(Unknown Source:82)\n\tat x.l6.run(SourceFile:739)\n\tat x.C0.run(SourceFile:32)\n\tat android.view.ViewPropertyAnimator$AnimatorEventListener.onAnimationEnd(ViewPropertyAnimator.java:1117)\n\tat android.animation.Animator$AnimatorListener.onAnimationEnd(Animator.java:584)\n\tat android.animation.ValueAnimator.endAnimation(ValueAnimator.java:1257)\n\tat android.animation.ValueAnimator.doAnimationFrame(ValueAnimator.java:1516)\n\tat android.animation.AnimationHandler.doAnimationFrame(AnimationHandler.java:272)\n\tat android.animation.AnimationHandler.access$100(AnimationHandler.java:39)\n\tat android.animation.AnimationHandler$1.doFrame(AnimationHandler.java:79)\n\tat android.view.Choreographer$CallbackRecord.run(Choreographer.java:1597)\n\tat android.view.Choreographer.doCallbacks(Choreographer.java:1263)\n\tat android.view.Choreographer.lambda$new$0$Choreographer(Choreographer.java:281)\n\tat android.view.Choreographer$$ExternalSyntheticLambda0.run(Unknown Source:2)\n\tat android.os.Handler.handleCallback(Handler.java:966)\n\tat android.os.Handler.dispatchMessage(Handler.java:110)\n\tat android.os.Looper.loopOnce(Looper.java:205)\n\tat android.os.Looper.loop(Looper.java:293)\n\tat android.app.ActivityThread.loopProcess(ActivityThread.java:10022)\n\tat android.app.ActivityThread.main(ActivityThread.java:10011)\n\tat java.lang.reflect.Method.invoke(Native Method)\n\tat com.android.internal.os.RuntimeInit$MethodAndArgsCaller.run(RuntimeInit.java:586)\n\tat com.android.internal.os.ZygoteInit.main(ZygoteInit.java:1242)\nCaused by: java.io.IOException: \n\tat android.content.res.AssetManager.nativeAssetRead(Native Method)\n\tat android.content.res.AssetManager.access$800(AssetManager.java:67)\n\tat android.content.res.AssetManager$AssetInputStream.read(AssetManager.java:1484)\n\tat sun.nio.cs.StreamDecoder.readBytes(StreamDecoder.java:291)\n\tat sun.nio.cs.",
+      "identity": {
+        "kind": "device",
+        "value": "f1a52923-40df-41fe-b00e-2e8d54bc9189"
+      },
+      "status": "done",
+      "createdAt": "2026-12-10T08:22:02Z",
+      "readAt": "2026-12-18T17:40:07Z",
+      "doneAt": "2026-12-18T17:40:07Z",
+      "updatedAt": "2026-12-18T17:40:07Z"
+    },
+    {
+      "id": "fb_bUuP5i9k0nC-pbG2",
+      "content": "昨天到今天一直索引失败，前天还能用，昨天更新的3.0今天更新2.1还是不能用",
+      "identity": {
+        "kind": "device",
+        "value": "02d5c2b8-f8b3-4a62-8b4a-3387c208fcf8"
+      },
+      "status": "done",
+      "createdAt": "2026-12-09T17:39:27Z",
+      "readAt": "2026-12-18T17:40:09Z",
+      "doneAt": "2026-12-18T17:40:09Z",
+      "updatedAt": "2026-12-18T17:40:09Z"
+    },
+    {
+      "id": "fb_xVZPSLuVDj7nhWA5",
+      "content": "旧索引读反馈怎么办",
+      "identity": {
+        "kind": "device",
+        "value": "f9be4b70-e0e2-46c3-bc54-46beaae5b860"
+      },
+      "status": "done",
+      "createdAt": "2026-12-06T15:36:41Z",
+      "readAt": "2026-12-18T17:40:10Z",
+      "doneAt": "2026-12-18T17:40:10Z",
+      "updatedAt": "2026-12-18T17:40:10Z"
+    },
     {
       "id": "fb_hJTUEnCrDOEbIR4p",
       "content": "软件库输入密码kdml，在浏览器里可以进入，在软件里会显示密码错误",
